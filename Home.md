@@ -1,4 +1,4 @@
-# Notes app wiki
+# Notes app V1
 
 this project allows anybody to create and store notes
 
